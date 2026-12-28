@@ -109,13 +109,13 @@ Committed to continuous learning and technological development, expanding my tec
 ### Completed Training
 
 - Playwright — Test Automation
+- Playwright — API Test Automation
 - Cypress — Intermediate Test Automation
 - Python Programming
 - Xray Test Management
 
 ### Currently Studying
 
-- Playwright — API Test Automation
 - Java — Programming and Project Development
 
 ---
@@ -141,7 +141,7 @@ They complement my professional experience in QA and reflect my commitment to co
 ## 🌎 Languages
 
 - Portuguese — Native
-- English — Intermediate, currently improving
+- English — Advanced
 - Spanish — Basic
 
 ---
